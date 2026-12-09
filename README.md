@@ -1,10 +1,10 @@
 # Caffeine Lane
 
-[![CI](https://github.com/acevedo-daniel/caffeine-lane/actions/workflows/ci.yml/badge.svg)](https://github.com/acevedo-daniel/caffeine-lane/actions/workflows/ci.yml)
+[![CI](https://github.com/acevedo-daniel/caffeine-lane/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/acevedo-daniel/caffeine-lane/actions/workflows/ci.yml)
 
-> An independent editorial journal for cafe racer builds, workshop guides, reviews, and rider culture.
+> Bilingual cafe racer journal for motorcycle builds, workshop guides, reviews, and reader discussions.
 
-Caffeine Lane publishes long-form motorcycle build logs with technical specs, workshop guides, and reviews, plus reader discussions and an interface in Spanish and English. It is a server-rendered Django application rather than a social feed or a single-page app.
+Caffeine Lane publishes long-form motorcycle build logs with technical specs, workshop guides, and reviews, plus reader discussions and an interface in Spanish and English. Django renders the journal on the server.
 
 **[Open the live demo](https://caffeine-lane.vercel.app/)**
 
@@ -15,11 +15,11 @@ Caffeine Lane publishes long-form motorcycle build logs with technical specs, wo
 
 ## Screenshots
 
-### Editorial home
+### Public experience
 
 ![Caffeine Lane editorial home with featured motorcycle stories in dark theme](docs/screenshots/public-home.png)
 
-### Experience & community
+### Core workflows
 
 | Article detail & build specs | Community discussion |
 | --- | --- |
@@ -144,11 +144,12 @@ production Docker container.
 
 ## Documentation
 
-- [Project & Domain](docs/PROJECT.md): Scope, user personas, editorial rules, and provenance.
-- [Architecture](docs/ARCHITECTURE.md): System topology, component boundaries, invariants, and trade-offs.
-- [Development Workflow](docs/DEVELOPMENT.md): Local environment, database commands, and asset pipeline.
-- [Testing Strategy](docs/TESTING.md): Testing strategy, test layers, and quality gates.
-- [Deployment Guide](docs/DEPLOYMENT.md): Hosting topology, Vercel runtime contract, and release pipeline.
+- [Project](docs/PROJECT.md) - scope, user personas, editorial rules, and provenance.
+- [Architecture](docs/ARCHITECTURE.md) - system topology, component boundaries, invariants, and trade-offs.
+- [Development](docs/DEVELOPMENT.md) - local environment, database commands, and asset pipeline.
+- [Testing](docs/TESTING.md) - testing strategy, test layers, and quality gates.
+- [Deployment](docs/DEPLOYMENT.md) - hosting topology, Vercel runtime contract, and release pipeline.
+- [Security](SECURITY.md) - vulnerability reporting and supported versions.
 
 ## License
 
